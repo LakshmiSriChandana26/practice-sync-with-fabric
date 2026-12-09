@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+temp/
+*.log
+
+# Local configuration
+local.settings.json
