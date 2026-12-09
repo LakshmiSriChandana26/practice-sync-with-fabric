@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "EventSchemaSet",
+    "displayName": "HealthcareEventSchema"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1181b410-7207-940a-4589-0411ad31f615"
+  }
+}

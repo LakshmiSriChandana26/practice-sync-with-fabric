@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {
+      "id": "dfb946d0-44f5-4c45-b200-62935727a423",
+      "name": "Healthcare_Python_Producer",
+      "type": "CustomEndpoint",
+      "properties": {}
+    }
+  ],
+  "destinations": [],
+  "streams": [
+    {
+      "id": "75c0ba17-0b7d-4dd2-97bb-2f29c005896e",
+      "name": "Healthcare_Streaming_ES-stream",
+      "type": "DefaultStream",
+      "properties": {},
+      "inputNodes": [
+        {
+          "name": "Healthcare_Python_Producer"
+        }
+      ]
+    }
+  ],
+  "operators": [],
+  "compatibilityLevel": "1.1"
+}
