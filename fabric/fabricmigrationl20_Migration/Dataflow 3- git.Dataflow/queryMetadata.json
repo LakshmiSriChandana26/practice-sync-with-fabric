@@ -1,0 +1,34 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dataflow 3- git",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "departments_api_snapshot": {
+      "queryId": "92b1ed5e-1b98-42e5-8057-bb866b84b550",
+      "queryName": "departments_api_snapshot",
+      "loadEnabled": false
+    },
+    "departments_api_snapshot_DataDestination": {
+      "queryId": "db1d5d30-95ca-4bb9-aa1e-06aa3192879f",
+      "queryName": "departments_api_snapshot_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "https://raw.githubusercontent.com/LakshmiSriChandana26/HealthcareData/main/departments_api_snapshot.json",
+      "kind": "Web",
+      "connectionId": "{\"ClusterId\":\"8402c74a-2a9c-49b0-97a2-387d610b47c7\",\"DatasourceId\":\"b774b659-2c8e-47bd-84e2-db978023f1fe\"}"
+    },
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"8402c74a-2a9c-49b0-97a2-387d610b47c7\",\"DatasourceId\":\"7a24758a-2e19-4801-bf53-1d4e658e4de1\"}"
+    }
+  ]
+}

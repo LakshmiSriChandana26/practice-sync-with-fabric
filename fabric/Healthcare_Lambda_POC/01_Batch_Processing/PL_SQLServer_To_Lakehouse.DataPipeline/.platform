@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "PL_SQLServer_To_Lakehouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "af61ba27-f8b9-a775-4af2-6e951b45e166"
+  }
+}

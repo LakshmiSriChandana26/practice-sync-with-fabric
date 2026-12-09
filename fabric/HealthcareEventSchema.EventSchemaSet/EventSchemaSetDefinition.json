@@ -1,0 +1,45 @@
+{
+  "eventTypes": [
+    {
+      "id": "HealthcareEventSchema",
+      "description": "",
+      "format": "CloudEvents/1.0",
+      "envelopeMetadata": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "type": {
+          "type": "string",
+          "required": true,
+          "value": "HealthcareEventSchema"
+        },
+        "source": {
+          "type": "string",
+          "required": true
+        },
+        "specversion": {
+          "type": "string",
+          "required": true
+        }
+      },
+      "schemaUrl": "#/schemas/HealthcareEventSchema",
+      "schemaFormat": "Avro/1.12.0"
+    }
+  ],
+  "schemas": [
+    {
+      "id": "HealthcareEventSchema",
+      "format": "Avro/1.12.0",
+      "versions": [
+        {
+          "id": "v1",
+          "format": "Avro/1.12.0",
+          "schema": "{\n \"fields\": [\n  {\n   \"name\": \"event_id\",\n   \"type\": \"string\"\n  },\n  {\n   \"name\": \"event_type\",\n   \"type\": \"string\"\n  },\n  {\n   \"name\": \"event_time\",\n   \"type\": \"string\"\n  },\n  {\n   \"name\": \"hospital_id\",\n   \"type\": \"string\"\n  },\n  {\n   \"name\": \"source_device_id\",\n   \"type\": \"string\"\n  },\n  {\n   \"name\": \"sequence_id\",\n   \"type\": \"string\"\n  },\n  {\n   \"name\": \"payload\",\n   \"type\": \"string\"\n  }\n ],\n \"type\": \"record\",\n \"name\": \"HealthcareEventSchema\"\n}",
+          "ancestor": "v1"
+        }
+      ]
+    }
+  ],
+  "name": "HealthcareEventSchema"
+}
